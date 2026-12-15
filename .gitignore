@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 *.db
 scratch.py
+try_day4.py
